@@ -1,64 +1,60 @@
-# ABTalks
+# ABTalks — Landing Page
 
-ABTalks is a student-focused platform designed around a 60-day coding challenge. Students solve daily coding challenges, track their progress, and build consistency through GitHub and LinkedIn activity.
+Landing page only (hackathon Day 1 scope). No dashboard, no day page, no backend, no database — just the marketing front page.
 
-## Pages
+## Stack
+- Next.js 14 (App Router) + TypeScript
+- Tailwind CSS (dark mode by default, mobile-first from 390px up)
+- lucide-react for icons
 
-### 1. Landing Page `/`
-
-The landing page introduces ABTalks to new students.
-
-It includes:
-- Hero section
-- Join Challenge CTA
-- Dashboard CTA
-- Platform features
-- How It Works
-- Statistics
-- Student testimonials
-- Footer
-
-### 2. Student Dashboard `/dashboard`
-
-The dashboard is the student's home screen after joining the challenge.
-
-It includes:
-- Current coding streak
-- Today's challenge
-- Challenge progress
-- Overall completion
-- GitHub and LinkedIn activity
-- 60-day challenge progress grid
-- Start Challenge button
-
-The dashboard currently uses mock data and does not require authentication or a backend.
-
-### 3. Challenge Day `/day/12`
-
-The Challenge Day page represents the complete experience for a single coding challenge.
-
-It includes:
-- Day and challenge information
-- Challenge description
-- Build requirements
-- Completion/progress information
-- GitHub submission section
-- LinkedIn submission section
-- Motivation/progress elements
-
-The current implementation uses mock data and does not require a database or authentication.
-
-## Tech Stack
-
-- Next.js
-- TypeScript
-- React
-- Tailwind CSS
-- Next.js App Router
+## Structure
+```
+app/
+  layout.tsx           -> fonts + metadata
+  page.tsx              -> landing page, composes all marketing sections
+  globals.css            -> tokens, glass/card/button utility classes
+  dashboard/
+    page.tsx              -> Student Dashboard route (/dashboard)
+components/
+  Navbar.tsx
+  Hero.tsx
+  Features.tsx
+  HowItWorks.tsx
+  Stats.tsx
+  Testimonials.tsx
+  Footer.tsx
+  ui/
+    Button.tsx
+    SectionHeading.tsx
+    FeatureCard.tsx
+    StreakGrid.tsx        -> signature 60-cell commit-streak graphic, reused in Hero
+  dashboard/
+    types.ts                -> shared TS types (models zero-streak / missed-day / empty states)
+    mockData.ts               -> realistic mock data for the active-student demo
+    DashboardHeader.tsx        -> branding + "Dashboard" indicator + mock profile avatar
+    StreakCard.tsx              -> current streak counter + motivating message
+    StreakStrip.tsx               -> 14-day visual streak indicator
+    TodayChallengeCard.tsx          -> today's task, difficulty, time, Start Challenge CTA
+    ChallengeProgressCard.tsx        -> X/60 progress bar + percentage
+    ChallengeGrid.tsx                  -> 60-cell visual calendar grid
+    OverallCompletionCard.tsx           -> completed / remaining / % stats
+    StandingCard.tsx                     -> percentile ranking + achievement badges
+    RecentActivityCard.tsx                -> recent day/GitHub/LinkedIn activity feed
+```
 
 ## Routes
+- `/` — Landing page
+- `/dashboard` — Student Dashboard (mock data, no auth)
 
-```text
-/
- /dashboard
- /day/12
+## Run locally
+```bash
+npm install
+npm run dev
+```
+Then open http://localhost:3000.
+
+## Design notes
+- Signature visual: a 60-cell "commit streak" grid (`StreakGrid.tsx`) styled like a heatmap, echoing the actual GitHub contribution graph students will be pushing to.
+- "How It Works" is framed as four git commands (`abtalks init`, `git commit`, `git push --share`, `echo $STATUS`) since the real workflow is genuinely sequential and git-native.
+- Palette: ink black background, violet primary accent, mint for "committed" states, amber for streak/fire moments.
+- Type: Space Grotesk (display), Inter (body), JetBrains Mono (data/terminal bits).

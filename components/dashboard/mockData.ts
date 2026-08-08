@@ -1,4 +1,12 @@
-import { DashboardData, DayStatus } from "./types";
+import {
+  DashboardData,
+  DayStatus,
+  LearningTrack,
+  LearningPath,
+  QuickStats,
+  RoadmapInfo,
+  LeaderboardEntry,
+} from "./types";
 
 // Last 14 days, oldest -> today. One missed day early on (outside the
 // current run) followed by the 12-day unbroken streak that's in progress
@@ -47,7 +55,7 @@ export const DASHBOARD_MOCK: DashboardData = {
   },
   overallCompletion: {
     completed: 11,
-    remaining: 49,
+    remaining: 48,
     total: 60,
   },
   standing: {
@@ -152,3 +160,37 @@ export const EMPTY_STATE_MOCK: DashboardData = {
   ],
   recentActivity: [],
 };
+
+// --- Added for: header quick stats, learning path, 60-day roadmap, leaderboard ---
+// Kept in sync with DASHBOARD_MOCK above: the student is on Day 12 of 60
+// everywhere on this dashboard — 12-day streak, days 1–11 completed,
+// day 12 current, days 13–60 upcoming.
+
+export const LEARNING_TRACKS: LearningTrack[] = [
+  { id: "ai-engineering", label: "AI Engineering", shortLabel: "AI", emoji: "🤖" },
+  { id: "web-development", label: "Web Development", shortLabel: "Web", emoji: "🌐" },
+  { id: "data-science", label: "Data Science", shortLabel: "Data", emoji: "📊" },
+];
+
+export const LEARNING_PATH_MOCK: LearningPath = {
+  trackId: "ai-engineering",
+  completedDays: 12,
+  totalDays: 60,
+};
+
+export const QUICK_STATS_MOCK: QuickStats = {
+  streakDays: 12,
+  progressPercent: 20,
+};
+
+export const ROADMAP_MOCK: RoadmapInfo = {
+  currentDay: 12,
+  totalDays: 60,
+  href: "/day/12",
+};
+
+export const LEADERBOARD_MOCK: LeaderboardEntry[] = [
+  { id: "lb-1", name: "Aarav Sharma", days: 42 },
+  { id: "lb-2", name: "Priya Patel", days: 39 },
+  { id: "lb-3", name: "You", days: 12, isCurrentUser: true },
+];

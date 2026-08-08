@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowRight, LayoutDashboard, Flame } from "lucide-react";
-import Button from "./ui/Button";
 import StreakGrid from "./ui/StreakGrid";
 
 export default function Hero() {
@@ -32,9 +31,10 @@ export default function Hero() {
           className="flex flex-col sm:flex-row items-center gap-3 pt-2 animate-fadeUp"
           style={{ animationDelay: "240ms" }}
         >
-          <Button variant="primary" icon={<ArrowRight className="w-4 h-4" />}>
+          <Link href="/day/12" className="btn-primary">
             Join Challenge
-          </Button>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
           <Link href="/dashboard" className="btn-secondary">
             Explore Dashboard
             <LayoutDashboard className="w-4 h-4" />

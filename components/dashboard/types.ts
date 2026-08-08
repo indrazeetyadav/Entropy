@@ -70,3 +70,39 @@ export interface DashboardData {
   achievements: Achievement[];
   recentActivity: ActivityItem[];
 }
+
+// --- Added for: header quick stats, learning path, 60-day roadmap, leaderboard ---
+
+export type LearningTrackId = "ai-engineering" | "web-development" | "data-science";
+
+export interface LearningTrack {
+  id: LearningTrackId;
+  label: string;
+  shortLabel: string;
+  emoji: string;
+}
+
+export interface LearningPath {
+  trackId: LearningTrackId;
+  completedDays: number;
+  totalDays: number;
+}
+
+export interface QuickStats {
+  streakDays: number;
+  progressPercent: number;
+}
+
+export interface RoadmapInfo {
+  currentDay: number;
+  totalDays: number;
+  /** Every day cell links here — only one Challenge Day route exists in this app. */
+  href: string;
+}
+
+export interface LeaderboardEntry {
+  id: string;
+  name: string;
+  days: number;
+  isCurrentUser?: boolean;
+}
