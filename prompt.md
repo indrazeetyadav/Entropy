@@ -165,9 +165,105 @@ TECH:
 - Do not unnecessarily modify unrelated files.
 BEFORE CODING:
 Inspect the existing Landing Page components and styling so the Dashboard looks like the same product, not a separate design.
-AFTER CODING:
-1. Tell me exactly which files you created/modified.
-2. Tell me the command to run the project.
-3. Confirm that /dashboard works.
-4. Confirm that the "Start Challenge" button points to /day/12.
-5. Do not build /day/12 yet.
+
+#challenge page prompt
+The Landing Page (/) and Student Dashboard (/dashboard) are already completed.
+Now build ONLY the third and final required screen:
+CHALLENGE DAY
+Route: /day/12
+IMPORTANT:
+- Work with the EXISTING ABTalks project.
+- Do NOT create a new project or folder.
+- Do NOT create abtalks 2, abtalks 3, etc.
+- Do NOT rebuild the Landing Page.
+- Do NOT rebuild the Dashboard.
+- Do NOT create authentication.
+- Do NOT create a backend.
+- Do NOT create a database.
+- Use realistic mock data.
+- Do NOT create any additional pages.
+- Do NOT modify unrelated files.
+The challenge page represents the complete experience of one coding challenge day.
+A student should be able to understand the task and see what they need to submit.
+PAGE: /day/12
+Create the following sections:
+1. HEADER
+- ABTalks branding
+- Day 12 indicator
+- Current streak indicator
+- Simple navigation/back button to /dashboard
+2. CHALLENGE OVERVIEW
+Show:
+- "Day 12 of 60"
+- Challenge title
+- Difficulty
+- Estimated time
+- Short description
+Use a realistic coding challenge, for example:
+"Two Sum"
+Difficulty: Easy
+Estimated time: 30 min
+Explain the problem clearly using mock content.
+3. WHAT YOU NEED TO BUILD
+Clearly explain:
+- What the student needs to solve
+- Expected input/output
+- A small example
+- Constraints
+Keep it visually readable on a 390px mobile screen.
+4. TODAY'S GOAL
+Show a clear checklist such as:
+☐ Understand the problem
+☐ Write the solution
+☐ Test the solution
+☐ Push your code to GitHub
+☐ Share your progress on LinkedIn
+5. SUBMISSION / PROOF OF WORK
+Create a polished section containing:
+- GitHub repository/commit input or mock field
+- LinkedIn post input or mock field
+- "Submit Proof" button
+IMPORTANT:
+These do NOT need to actually connect to GitHub or LinkedIn.
+Use mock/demo interactions only.
+6. COMPLETION STATE
+Include a way for the student to mark the challenge as completed using mock client-side state.
+For example:
+"Mark Challenge Complete"
+After clicking it, visually show:
+"Day 12 Completed ✓"
+Do not create backend persistence.
+7. MOTIVATION
+Add a small motivational section showing something like:
+"12 days completed. Keep your streak alive."
+Keep it subtle and consistent with the ABTalks design.
+DESIGN:
+- Match the existing Landing Page and Dashboard design.
+- Dark theme.
+- Premium modern UI.
+- Mobile-first at exactly 390px.
+- Rounded cards.
+- Glassmorphism where appropriate.
+- Gradient accents.
+- Clean typography.
+- Excellent spacing.
+- Smooth but subtle animations.
+- No horizontal scrolling.
+- Make the challenge content easy to read.
+RESPONSIVENESS:
+The hackathon evaluator will open:
+ /day/12
+at 390px width.
+Make this viewport the priority.
+NAVIGATION:
+- Back/Dashboard button → /dashboard
+- Do not create any other routes.
+TECH:
+- Use the existing Next.js App Router project.
+- TypeScript.
+- Tailwind CSS.
+- Reuse existing components where appropriate.
+- Follow the existing project structure.
+- Do not unnecessarily modify existing pages.
+IMPORTANT:
+Before coding, inspect the existing Landing Page and Dashboard styling so the Challenge page feels like the SAME ABTalks product.
