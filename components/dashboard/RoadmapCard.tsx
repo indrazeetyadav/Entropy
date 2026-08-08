@@ -3,7 +3,7 @@ import { RoadmapInfo } from "./types";
 
 export default function RoadmapCard({ roadmap }: { roadmap: RoadmapInfo }) {
   return (
-    <div className="card p-4 sm:p-5 flex flex-col gap-3.5">
+    <div className="glass-panel p-4 sm:p-5 flex flex-col gap-3.5">
       <div className="flex items-center justify-between">
         <span className="eyebrow">
           <span className="w-1.5 h-1.5 rounded-full bg-mint" />

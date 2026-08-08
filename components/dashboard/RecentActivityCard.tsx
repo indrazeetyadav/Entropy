@@ -10,7 +10,7 @@ const ACTIVITY_STYLE: Record<ActivityType, { icon: typeof CheckCircle2; classes:
 
 export default function RecentActivityCard({ activity }: { activity: ActivityItem[] }) {
   return (
-    <div className="card p-5 sm:p-6 flex flex-col gap-5">
+    <div className="glass-panel p-5 sm:p-6 flex flex-col gap-5">
       <span className="eyebrow">
         <span className="w-1.5 h-1.5 rounded-full bg-mint" />
         Recent Activity

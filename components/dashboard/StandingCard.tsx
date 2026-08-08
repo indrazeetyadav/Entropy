@@ -11,14 +11,14 @@ export default function StandingCard({
   achievements: Achievement[];
 }) {
   return (
-    <div className="card p-5 sm:p-6 flex flex-col gap-6">
+    <div className="glass-panel p-5 sm:p-6 flex flex-col gap-6">
       <div className="flex flex-col gap-4">
         <span className="eyebrow">
           <span className="w-1.5 h-1.5 rounded-full bg-amber" />
           Your Standing
         </span>
 
-        <div className="flex items-center gap-4 rounded-xl bg-white/[0.03] px-4 py-4">
+        <div className="flex items-center gap-4 rounded-xl bg-white/[0.04] border border-white/[0.06] backdrop-blur-sm px-4 py-4">
           <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-mint/10 text-mint shrink-0">
             <TrendingUp className="w-5 h-5" strokeWidth={2} />
           </span>

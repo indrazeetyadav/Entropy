@@ -13,7 +13,7 @@ export default function StreakCard({ streak }: { streak: StreakInfo }) {
   const hasStreak = streak.count > 0;
 
   return (
-    <div className="card p-5 sm:p-6 flex flex-col gap-5 relative overflow-hidden">
+    <div className="glass-panel p-5 sm:p-6 flex flex-col gap-5 relative overflow-hidden">
       {hasStreak && (
         <div className="absolute -top-10 -right-10 w-32 h-32 bg-amber/10 blur-3xl rounded-full animate-pulseGlow" />
       )}

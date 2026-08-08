@@ -9,7 +9,7 @@ const RANK_STYLES = [
 
 export default function LeaderboardCard({ entries }: { entries: LeaderboardEntry[] }) {
   return (
-    <div className="card p-5 sm:p-6 flex flex-col gap-5">
+    <div className="glass-panel p-5 sm:p-6 flex flex-col gap-5">
       <span className="eyebrow">
         <span className="w-1.5 h-1.5 rounded-full bg-amber" />
         Leaderboard
@@ -21,7 +21,7 @@ export default function LeaderboardCard({ entries }: { entries: LeaderboardEntry
             key={entry.id}
             className={`flex items-center gap-3 rounded-xl px-3.5 py-3 transition-colors duration-200 ${
               entry.isCurrentUser
-                ? "border border-violet-500/40 bg-violet-500/[0.08]"
+                ? "border border-violet-500/40 bg-violet-500/[0.10] backdrop-blur-sm"
                 : "border border-transparent"
             }`}
           >

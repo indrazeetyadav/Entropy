@@ -9,11 +9,13 @@ function statusFor(dayIndex: number, currentDay: number): DayStatus {
 }
 
 const CELL_CLASS: Record<DayStatus, string> = {
-  completed: "bg-mint/80 text-ink hover:bg-mint",
+  completed:
+    "bg-mint/70 backdrop-blur-sm border border-mint/40 text-ink hover:bg-mint/90",
   current:
-    "bg-amber text-ink ring-2 ring-amber/50 ring-offset-2 ring-offset-ink animate-pulseGlow hover:brightness-110",
+    "bg-amber/95 backdrop-blur-sm border border-white/30 text-ink ring-2 ring-amber/40 ring-offset-2 ring-offset-ink animate-pulseGlow hover:brightness-110",
   missed: "border-2 border-dashed border-amber/50 text-amber",
-  upcoming: "bg-white/[0.05] text-muted hover:bg-white/[0.08]",
+  upcoming:
+    "bg-white/[0.06] backdrop-blur-sm border border-white/[0.08] text-muted hover:bg-white/[0.12] hover:border-white/[0.16]",
 };
 
 export default function RoadmapGrid({

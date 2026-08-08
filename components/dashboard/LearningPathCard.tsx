@@ -19,7 +19,7 @@ export default function LearningPathCard({
   const daysLeft = path.totalDays - path.completedDays;
 
   return (
-    <div className="card p-5 sm:p-6 flex flex-col gap-5 relative">
+    <div className="glass-panel p-5 sm:p-6 flex flex-col gap-5 relative">
       <span className="eyebrow">
         <span className="w-1.5 h-1.5 rounded-full bg-violet-400" />
         Your Learning Path
@@ -68,7 +68,7 @@ export default function LearningPathCard({
             onClick={() => setOpen(false)}
             className="fixed inset-0 z-40 cursor-default"
           />
-          <div className="absolute left-5 right-5 sm:left-6 sm:right-6 top-[4.75rem] z-50 card p-2 flex flex-col gap-1 animate-fadeUp">
+          <div className="absolute left-5 right-5 sm:left-6 sm:right-6 top-[4.75rem] z-50 glass-panel-solid p-2 flex flex-col gap-1 animate-fadeUp">
             {tracks.map((track) => {
               const selected = track.id === path.trackId;
               return (

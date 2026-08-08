@@ -267,3 +267,114 @@ TECH:
 - Do not unnecessarily modify existing pages.
 IMPORTANT:
 Before coding, inspect the existing Landing Page and Dashboard styling so the Challenge page feels like the SAME ABTalks product.
+
+# added streak and days table
+I need you to fix a few consistency and sizing issues in the EXISTING ABTalks Dashboard (/dashboard).
+
+IMPORTANT:
+- Work ONLY inside the current existing ABTalks project.
+- DO NOT create a new project or folder such as abtalks 7, abtalks 8, etc.
+- Inspect the existing Dashboard implementation before editing.
+- Do not change the Landing Page or Challenge Day page unnecessarily.
+- Do not add backend/auth/database.
+- Use the existing mock-data approach.
+
+MAIN FIX — CURRENT DAY MUST BE 12:
+
+The current student's streak is DAY 12.
+
+Therefore, the dashboard must consistently represent the student as being on Day 12.
+
+Update all relevant dashboard UI/mock data so that:
+- Streak = 12 days / 12d
+- Current challenge = Day 12
+- Progress = 12/60
+- Completed days = 1–11
+- Day 12 = CURRENT/ACTIVE
+- Days 13–60 = UPCOMING
+- Remaining = 48 days
+
+IMPORTANT:
+Do not leave any conflicting values such as:
+- 2d streak
+- 2/60 progress
+- Day 3 current
+- 2 completed days
+
+Everything on the dashboard should tell the same story: THE STUDENT IS CURRENTLY ON DAY 12.
+
+60-DAY ROADMAP:
+
+The current roadmap is visually too large.
+
+Make the roadmap/grid slightly smaller and more compact while keeping it easy to tap on mobile.
+
+Requirements:
+- Keep all 60 days.
+- Keep the same visual states:
+  - Days 1–11 → completed
+  - Day 12 → current
+  - Days 13–60 → upcoming
+- Keep "12/60" in the roadmap header.
+- Reduce the overall card/grid size and padding.
+- Reduce the size of each day cell slightly.
+- Keep the grid readable at 390px mobile width.
+- Do NOT make it so small that the numbers become difficult to tap/read.
+- Avoid horizontal scrolling.
+
+# Fixed minor flaws
+I want a DESIGN-ONLY improvement to the existing ABTalks project.
+
+IMPORTANT:
+- Work ONLY inside the current existing ABTalks project.
+- DO NOT create a new project/folder such as abtalks 8, abtalks 9, etc.
+- Do NOT change the existing functionality, routes, mock data, or interactions.
+- Do NOT add backend, authentication, database, or new features.
+- Do NOT change the required routes: /, /dashboard, /day/12.
+
+DESIGN CHANGE:
+
+Improve the existing UI using a tasteful GLASSMORPHISM design system, especially on the Dashboard.
+
+Use:
+- backdrop blur
+- semi-transparent dark backgrounds
+- subtle translucent borders
+- soft shadows
+- layered glass cards
+- subtle gradients
+- good contrast between text and backgrounds
+
+IMPORTANT: Glassmorphism is being used to IMPROVE readability, not reduce it.
+
+Readability requirements:
+- Main text must remain high contrast.
+- Secondary text must remain clearly readable.
+- Do not make cards excessively transparent.
+- Use enough background opacity behind text.
+- Avoid excessive blur that makes content difficult to read.
+- Keep buttons clearly distinguishable and easy to tap.
+- Maintain strong visual hierarchy.
+
+Apply the style consistently to:
+1. Dashboard header
+2. Stats cards
+3. Learning path card
+4. 60-Day Roadmap card
+5. Roadmap day cells
+6. Leaderboard card
+7. Any existing dashboard navigation/buttons
+
+Keep the existing ABTalks dark theme and color language.
+
+MOBILE-FIRST:
+The hackathon evaluates at 390px width.
+Make sure:
+- No horizontal scrolling
+- Cards fit properly
+- Text remains readable
+- Buttons remain touch-friendly
+- Glass effects don't make the UI cluttered
+
+DO NOT redesign the entire application.
+This is only a visual polish pass on the existing UI.

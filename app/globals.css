@@ -59,6 +59,31 @@
   .card-hover {
     @apply hover:border-violet-500/40 hover:-translate-y-1 hover:bg-surface2;
   }
+
+  /* Dashboard-only glassmorphism system. Kept separate from .card/.glass
+     above so the Landing Page and Challenge Day page are unaffected. */
+  .glass-panel {
+    @apply relative rounded-2xl border border-white/[0.10] bg-surface/65 backdrop-blur-xl shadow-card transition-all duration-300;
+  }
+
+  .glass-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0) 45%);
+  }
+
+  .glass-panel-hover {
+    @apply hover:border-violet-500/40 hover:-translate-y-1 hover:bg-surface2/70;
+  }
+
+  /* Higher-opacity variant for floating/overlay UI (e.g. the track-switcher
+     dropdown) that sits above other cards and needs to stay easy to read. */
+  .glass-panel-solid {
+    @apply relative rounded-2xl border border-white/[0.12] bg-surface/90 backdrop-blur-2xl shadow-card;
+  }
 }
 
 @layer utilities {

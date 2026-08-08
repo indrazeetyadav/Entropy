@@ -35,17 +35,17 @@ export default function DashboardGreeting({
       </div>
 
       <div className="flex flex-wrap items-center gap-2">
-        <span className="flex items-center gap-1.5 rounded-full glass px-3.5 py-2 text-sm">
+        <span className="flex items-center gap-1.5 rounded-full glass bg-white/[0.07] shadow-card px-3.5 py-2 text-sm">
           <Flame className="w-4 h-4 text-amber" strokeWidth={2.2} />
           <span className="font-display font-semibold">{quickStats.streakDays}d</span>
           <span className="text-muted text-xs">Streak</span>
         </span>
-        <span className="flex items-center gap-1.5 rounded-full glass px-3.5 py-2 text-sm">
+        <span className="flex items-center gap-1.5 rounded-full glass bg-white/[0.07] shadow-card px-3.5 py-2 text-sm">
           <Trophy className="w-4 h-4 text-mint" strokeWidth={2.2} />
           <span className="font-display font-semibold">{quickStats.progressPercent}%</span>
           <span className="text-muted text-xs">Progress</span>
         </span>
-        <span className="flex items-center gap-1.5 rounded-full glass px-3.5 py-2 text-sm">
+        <span className="flex items-center gap-1.5 rounded-full glass bg-white/[0.07] shadow-card px-3.5 py-2 text-sm">
           <span className="text-base leading-none">{trackEmoji}</span>
           <span className="font-display font-semibold">{trackShortLabel}</span>
         </span>

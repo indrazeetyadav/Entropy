@@ -5,7 +5,7 @@ export default function ChallengeProgressCard({ progress }: { progress: Challeng
   const percent = Math.round((progress.currentDay / progress.totalDays) * 100);
 
   return (
-    <div className="card p-5 sm:p-6 flex flex-col gap-5">
+    <div className="glass-panel p-5 sm:p-6 flex flex-col gap-5">
       <div className="flex items-center justify-between">
         <span className="eyebrow">
           <span className="w-1.5 h-1.5 rounded-full bg-violet-400" />

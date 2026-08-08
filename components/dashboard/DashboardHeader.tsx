@@ -5,7 +5,7 @@ export default function DashboardHeader({ profile }: { profile: StudentProfile }
   return (
     <header className="sticky top-0 z-50 w-full">
       <div className="section pt-4">
-        <nav className="glass flex items-center justify-between rounded-2xl px-4 sm:px-5 py-3">
+        <nav className="glass bg-white/[0.07] shadow-card flex items-center justify-between rounded-2xl px-4 sm:px-5 py-3">
           <a href="/" className="flex items-center gap-2 shrink-0">
             <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-b from-violet-400 to-violet-600 shadow-glow">
               <Terminal className="w-4 h-4 text-white" strokeWidth={2.5} />
