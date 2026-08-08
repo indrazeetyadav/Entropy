@@ -31,7 +31,7 @@ const last14Days: DayStatus[] = [
 
 export const DASHBOARD_MOCK: DashboardData = {
   profile: {
-    name: "Aarav Mehta",
+    name: "Team Entropy",
     initials: "AM",
     college: "ABES Engineering College",
   },
@@ -190,7 +190,7 @@ export const ROADMAP_MOCK: RoadmapInfo = {
 };
 
 export const LEADERBOARD_MOCK: LeaderboardEntry[] = [
-  { id: "lb-1", name: "Aarav Sharma", days: 42 },
-  { id: "lb-2", name: "Priya Patel", days: 39 },
-  { id: "lb-3", name: "You", days: 12, isCurrentUser: true },
+  { id: "lb-1", name: "Kapil Patel", days: 42 },
+  { id: "lb-2", name: "Himanshu Shishodia", days: 39 },
+  { id: "lb-3", name: "Indrajeet Yadav", days: 12, isCurrentUser: true },
 ];
