@@ -10,9 +10,11 @@ Landing page only (hackathon Day 1 scope). No dashboard, no day page, no backend
 ## Structure
 ```
 app/
-  layout.tsx      -> fonts + metadata
-  page.tsx         -> composes all sections
-  globals.css       -> tokens, glass/card/button utility classes
+  layout.tsx           -> fonts + metadata
+  page.tsx              -> landing page, composes all marketing sections
+  globals.css            -> tokens, glass/card/button utility classes
+  dashboard/
+    page.tsx              -> Student Dashboard route (/dashboard)
 components/
   Navbar.tsx
   Hero.tsx
@@ -25,8 +27,24 @@ components/
     Button.tsx
     SectionHeading.tsx
     FeatureCard.tsx
-    StreakGrid.tsx   -> signature 60-cell commit-streak graphic, reused in Hero
+    StreakGrid.tsx        -> signature 60-cell commit-streak graphic, reused in Hero
+  dashboard/
+    types.ts                -> shared TS types (models zero-streak / missed-day / empty states)
+    mockData.ts               -> realistic mock data for the active-student demo
+    DashboardHeader.tsx        -> branding + "Dashboard" indicator + mock profile avatar
+    StreakCard.tsx              -> current streak counter + motivating message
+    StreakStrip.tsx               -> 14-day visual streak indicator
+    TodayChallengeCard.tsx          -> today's task, difficulty, time, Start Challenge CTA
+    ChallengeProgressCard.tsx        -> X/60 progress bar + percentage
+    ChallengeGrid.tsx                  -> 60-cell visual calendar grid
+    OverallCompletionCard.tsx           -> completed / remaining / % stats
+    StandingCard.tsx                     -> percentile ranking + achievement badges
+    RecentActivityCard.tsx                -> recent day/GitHub/LinkedIn activity feed
 ```
+
+## Routes
+- `/` — Landing page
+- `/dashboard` — Student Dashboard (mock data, no auth)
 
 ## Run locally
 ```bash

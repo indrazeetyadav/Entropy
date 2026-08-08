@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight, LayoutDashboard, Flame } from "lucide-react";
 import Button from "./ui/Button";
 import StreakGrid from "./ui/StreakGrid";
@@ -34,9 +35,10 @@ export default function Hero() {
           <Button variant="primary" icon={<ArrowRight className="w-4 h-4" />}>
             Join Challenge
           </Button>
-          <Button variant="secondary" icon={<LayoutDashboard className="w-4 h-4" />}>
+          <Link href="/dashboard" className="btn-secondary">
             Explore Dashboard
-          </Button>
+            <LayoutDashboard className="w-4 h-4" />
+          </Link>
         </div>
 
         {/* Signature graphic: live streak grid inside a terminal-style card */}
